@@ -36,8 +36,6 @@ This project demonstrates the implementation of an ATM controller using digital 
 ```text
 src/
 testbench/
-simulation/
-docs/
 README.md
 LICENSE
 ```
