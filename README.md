@@ -66,12 +66,6 @@ LICENSE
 
 ---
 
-## Simulation
-
-![Waveform](simulation/waveform.png)
-
----
-
 ## Future Improvements
 
 - PIN Change
